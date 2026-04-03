@@ -1,0 +1,29 @@
+{
+  "name": "vscode-error-sound",
+  "displayName": "Error Sound",
+  "description": "Plays a sound when a terminal command fails",
+  "version": "0.0.1",
+  "publisher": "personal",
+  "engines": {
+    "vscode": "^1.86.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {},
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.86.0",
+    "@types/node": "20.x",
+    "typescript": "^5.3.3"
+  }
+}
